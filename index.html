@@ -82,12 +82,6 @@
       font-size: 1.02rem;
       color: var(--ink-muted);
     }
-    .pkg {
-      margin: 6px 0 0;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 0.82rem;
-      color: var(--ink-muted);
-    }
     .cards {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -137,13 +131,6 @@
     a.btn.primary:hover, a.btn.primary:focus-visible {
       background: #922d26;
     }
-    .meta-note {
-      margin-top: 18px;
-      padding-top: 14px;
-      border-top: 1px solid var(--rule);
-      font-size: 0.88rem;
-      color: var(--ink-muted);
-    }
     footer {
       text-align: center;
       color: #c7b48b;
@@ -167,8 +154,7 @@
         <img class="app-icon" src="assets/play_store_512.png" alt="Crowns &amp; Whiskers app icon">
         <div class="hero-text">
           <h1>Crowns &amp; Whiskers: Cora's Chronicles</h1>
-          <p class="subtitle">A deterministic medieval pet-clan real-time strategy game by <strong>Brushed Coton Studios</strong>.</p>
-          <p class="pkg">Package ID: com.brushedcoton.crownsandwhiskers</p>
+          <p class="subtitle">A medieval pet-clan real-time strategy game by <strong>Brushed Coton Studios</strong>.</p>
         </div>
       </section>
 
@@ -176,29 +162,25 @@
         <article class="card">
           <div>
             <h2>Privacy Policy</h2>
-            <p>Clear disclosures on local-only saves, Google Play Billing and Asset Delivery, Android Vitals, zero ads, and strictly opt-in anonymous diagnostics.</p>
+            <p>How we handle local saves, Google Play purchases, downloads, and privacy&mdash;with zero ads and no personal data collected.</p>
           </div>
           <a class="btn" href="privacy.html">Read Privacy Policy</a>
         </article>
         <article class="card">
           <div>
             <h2>Closed Beta Support</h2>
-            <p>How to export local diagnostic logs, Closed Beta notes (English-only build, Wi-Fi download size, LAN multiplayer), and troubleshooting tips.</p>
+            <p>How to export local diagnostic logs, Closed Beta notes, and quick troubleshooting tips.</p>
           </div>
           <a class="btn" href="support.html">Open Support Guide</a>
         </article>
         <article class="card">
           <div>
             <h2>Report a Bug or Feedback</h2>
-            <p>Found a crash, visual glitch, pathing stall, or tutorial hiccup? File a structured report directly on our public tracker.</p>
+            <p>Found a crash, visual glitch, or tutorial hiccup? File a structured report directly on our public tracker.</p>
           </div>
           <a class="btn primary" href="https://github.com/TudorCretu/brushed-coton-studios/issues/new/choose">File Report on GitHub</a>
         </article>
       </div>
-
-      <p class="meta-note">
-        <strong>Asset Provenance:</strong> The simulation core, lockstep netcode, flow-field pathfinding, 3D BMesh models, shaders, UI, and game rules are 100% procedural/human-authored with zero live runtime generative AI. Pre-generated AI-assisted assets (2D vellum chronicle plates, creature foley, and music stems) are manually curated and gated by automated quality checks.
-      </p>
     </main>
     <footer>
       &copy; 2026 Brushed Coton Studios &middot;
