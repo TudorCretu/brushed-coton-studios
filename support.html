@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Closed Beta Support — Crowns &amp; Whiskers: Cora's Chronicles</title>
+  <meta name="description" content="Closed Beta support, troubleshooting, and bug report guide for Crowns &amp; Whiskers: Cora's Chronicles.">
+  <link rel="icon" type="image/png" href="assets/brushed_coton_favicon_64.png">
+  <link rel="shortcut icon" href="assets/brushed_coton_favicon.ico">
+  <style>
+    :root {
+      --desk: #170d08;
+      --walnut: #26160e;
+      --vellum: #f4e8c1;
+      --vellum-deep: #e8d5a3;
+      --ink: #24160c;
+      --ink-muted: #5a3d27;
+      --brass: #b08234;
+      --crimson: #7c241e;
+      --rule: #c5a86c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background: radial-gradient(circle at top, #2e1b11 0%, var(--desk) 70%);
+      color: var(--ink);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 24px 18px 48px;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+      color: var(--vellum);
+    }
+    nav a {
+      color: var(--vellum);
+      text-decoration: none;
+      font-size: 0.94rem;
+      margin-left: 14px;
+    }
+    nav a:hover, nav a:focus-visible { text-decoration: underline; }
+    nav .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-left: 0;
+      font-weight: bold;
+    }
+    nav .brand img { width: 32px; height: 32px; }
+    main.sheet {
+      background: linear-gradient(180deg, #f8eed0 0%, var(--vellum) 55%, var(--vellum-deep) 100%);
+      border: 2px solid var(--brass);
+      border-radius: 10px;
+      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.55), inset 0 0 0 1px rgba(255, 250, 232, 0.7);
+      padding: 30px 28px;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.75rem; }
+    .lead {
+      margin: 0 0 18px;
+      color: var(--ink-muted);
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 14px;
+    }
+    h2 {
+      margin: 22px 0 8px;
+      font-size: 1.18rem;
+      color: var(--crimson);
+      border-bottom: 1px solid rgba(197, 168, 108, 0.6);
+      padding-bottom: 4px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 16px 0 20px;
+    }
+    a.btn {
+      display: inline-block;
+      text-decoration: none;
+      background: var(--walnut);
+      color: var(--vellum);
+      border: 1px solid var(--brass);
+      border-radius: 6px;
+      padding: 10px 16px;
+      font-size: 0.94rem;
+      font-weight: bold;
+    }
+    a.btn.primary {
+      background: var(--crimson);
+      border-color: #d3a655;
+    }
+    a.btn:hover, a.btn:focus-visible { opacity: 0.92; outline: 2px solid var(--brass); outline-offset: 2px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background: rgba(36, 22, 12, 0.08);
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+    .note-box {
+      background: rgba(255, 250, 235, 0.78);
+      border: 1px solid var(--rule);
+      border-left: 4px solid var(--brass);
+      padding: 12px 16px;
+      border-radius: 0 6px 6px 0;
+      margin: 14px 0;
+    }
+    ul, ol { padding-left: 22px; }
+    main a:not(.btn) { color: var(--crimson); }
+    footer {
+      text-align: center;
+      color: #c7b48b;
+      font-size: 0.85rem;
+      margin-top: 22px;
+    }
+    footer a { color: var(--vellum); }
+    @media (max-width: 560px) {
+      main.sheet { padding: 20px 16px; }
+      h1 { font-size: 1.45rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="index.html">
+        <img src="assets/brushed_coton_mark_cream.svg" alt="Brushed Coton Studios mark">
+        <span>Brushed Coton Studios</span>
+      </a>
+      <div>
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="https://github.com/TudorCretu/brushed-coton-studios/issues">Issues</a>
+      </div>
+    </nav>
+
+    <main class="sheet">
+      <h1>Closed Beta Support &amp; Bug Reports</h1>
+      <p class="lead">Thank you for testing <strong>Crowns &amp; Whiskers: Cora's Chronicles</strong>! Your device notes and gameplay feedback directly shape our launch build.</p>
+
+      <div class="cta-row">
+        <a class="btn primary" href="https://github.com/TudorCretu/brushed-coton-studios/issues/new/choose">Report a Bug or Share Feedback</a>
+        <a class="btn" href="https://github.com/TudorCretu/brushed-coton-studios/issues">View Open Issues</a>
+      </div>
+
+      <h2>How to Export Diagnostic Logs In-Game</h2>
+      <p>If you hit a freeze, crash, slow framerate, pathing stall, or UI overlap, attaching your local diagnostics helps us fix it quickly:</p>
+      <ol>
+        <li>Open <strong>Settings &rarr; About &rarr; Diagnostics</strong> (or tap the version footer on the Main Menu and open the <strong>Diagnostics</strong> tab).</li>
+        <li>Tap <strong>Copy Report</strong> to paste your device model, GPU, graphics tier, build commit, and locale straight into the issue form.</li>
+        <li>For deeper bugs or crashes, tap <strong>Export Logs (.zip)</strong> to save a scrubbed local bundle on your device and optionally attach it to your GitHub issue.</li>
+      </ol>
+      <p><em>Privacy reminder:</em> Log exports never upload automatically and strip local filesystem paths.</p>
+
+      <h2>Closed Beta Notes &amp; What to Expect</h2>
+      <div class="note-box">
+        <ul>
+          <li><strong>Language:</strong> Closed Beta is <strong>English-only</strong> so you experience consistent menus, tech descriptions, and campaign text. Additional languages unlock at v1.0 launch.</li>
+          <li><strong>Install Size &amp; Wi-Fi:</strong> The base game plus included 96px battle models for all 13 clans is roughly <strong>1.2&ndash;1.55 GiB</strong> (and optional expansion packs are ~375&ndash;390 MiB each). We strongly recommend installing over <strong>Wi-Fi</strong>.</li>
+          <li><strong>Multiplayer Scope:</strong> <strong>LAN / Direct-IP</strong> 1v1 and 2v2 lockstep multiplayer are live in this beta. Internet matchmaking relay and Ranked 1v1 Elo are planned for <strong>v1.1</strong>.</li>
+          <li><strong>Free-to-Try Content:</strong> Play 4 full clans (<em>Duchy of Tul&eacute;ar</em>, <em>Lop-Ear Shires</em>, <em>Siamese Spire-Court</em>, <em>Golden Hamster Guild</em>) and 33 missions including <em>The Squire's Spur</em> tutorial and <em>Trials of the Three Seals</em>. All 9 expansion clans remain viewable as AI opponents and cameos with their real breed models.</li>
+        </ul>
+      </div>
+
+      <h2>What We Especially Want Tested</h2>
+      <ul>
+        <li><strong>Tutorial flow:</strong> Any confusing step, missed tap target, or pacing stall in <em>The Squire's Spur</em> (Lessons 1&ndash;7).</li>
+        <li><strong>Performance &amp; thermals:</strong> How the game feels after 15&ndash;20 minutes on your phone (especially 4&ndash;6 GB RAM devices). Lowering the preset to <em>Low</em> or <em>Medium</em> in <em>Settings &rarr; Graphics</em> can help prevent overheating.</li>
+        <li><strong>Controls &amp; readability:</strong> Touch selection, building placement, alert banners, and UI scaling on your screen aspect ratio.</li>
+        <li><strong>Purchases &amp; Downloads:</strong> Store modal clarity, <em>Restore Purchases</em>, download progress, and Wi-Fi/mobile-data prompts on Google Play Internal/Closed Testing.</li>
+      </ul>
+
+      <h2>Need Help With a Purchase or Pack Download?</h2>
+      <p>If an expansion pack shows <em>Owned &mdash; Not Downloaded</em>, open <strong>Settings &rarr; About &rarr; Downloads</strong> to download or cancel/retry the pack. If ownership is missing after reinstalling, tap <strong>Restore Purchases</strong> while signed into the same Google Play account used for the purchase.</p>
+      <p>Still stuck? <a href="https://github.com/TudorCretu/brushed-coton-studios/issues/new/choose">Open an issue</a> and avoid posting any personal payment details or order screenshots containing your address.</p>
+    </main>
+
+    <footer>
+      &copy; 2026 Brushed Coton Studios &middot;
+      <a href="index.html">Home</a> &middot;
+      <a href="privacy.html">Privacy Policy</a> &middot;
+      <a href="https://github.com/TudorCretu/brushed-coton-studios/issues">GitHub Issues</a>
+    </footer>
+  </div>
+</body>
+</html>

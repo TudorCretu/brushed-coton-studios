@@ -1,0 +1,48 @@
+name: Bug Report
+description: Report a crash, freeze, visual glitch, pathing issue, or tutorial blocker in Crowns & Whiskers
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping test **Crowns & Whiskers: Cora's Chronicles**!
+        Please do **not** include personal payment receipts, email addresses, or private account details.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the issue and what you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Tap ...
+        3. Observe ...
+    validations:
+      required: false
+  - type: input
+    id: device
+    attributes:
+      label: Device model & Android version
+      placeholder: "e.g. Pixel 9 (Android 16), Galaxy A54 (Android 14)"
+    validations:
+      required: false
+  - type: input
+    id: mode
+    attributes:
+      label: Mode / Mission / Clan
+      placeholder: "e.g. Squire's Spur L2, Skirmish vs Siamese, Main Menu"
+    validations:
+      required: false
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics report (optional)
+      description: Copy from Settings -> About -> Diagnostics -> Copy Report, or attach the exported .zip bundle.
+    validations:
+      required: false

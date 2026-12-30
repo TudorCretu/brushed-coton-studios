@@ -1,0 +1,33 @@
+name: Beta Feedback
+description: Share gameplay balance, touch controls, performance, or UX feedback
+title: "[Feedback]: "
+labels: ["feedback"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Feedback area
+      options:
+        - Tutorial / Onboarding
+        - Touch Controls & UI Readability
+        - Performance / Battery / Thermals
+        - Campaigns & Story
+        - Skirmish Balance & AI
+        - Store / Downloads / Restore Purchases
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Your feedback
+      description: What felt great, and what should we improve before launch?
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device model (optional)
+      placeholder: "e.g. Pixel 8a, OnePlus 12R"
+    validations:
+      required: false
